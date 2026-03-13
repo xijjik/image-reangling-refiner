@@ -42,7 +42,6 @@ export const actions: Actions = {
             vertical_angle,
             distance,
             seed: -1,
-            size: "1920*1080",
             output_format: "jpeg",
             enable_sync_mode: true,
             enable_base64_output: true
@@ -82,6 +81,12 @@ export const actions: Actions = {
 
       const response = await ai.models.generateContent({
         model: "gemini-3.1-flash-image-preview",
+        config: {
+          imageConfig: {
+            imageSize: "2K",
+            aspectRatio: "16:9"
+          }
+        },
         contents: [
           {
             role: "user",

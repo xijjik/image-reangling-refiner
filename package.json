@@ -26,6 +26,7 @@
 		"@google/genai": "^1.44.0",
 		"@types/three": "^0.183.1",
 		"lucide-svelte": "^0.577.0",
+		"sharp": "^0.34.5",
 		"three": "^0.183.2",
 		"three-viewport-gizmo": "^2.2.0",
 		"wavespeed": "^0.2.3"

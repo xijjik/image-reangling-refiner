@@ -47,12 +47,6 @@
   function handleDragOver(e: DragEvent) {
     e.preventDefault();
   }
-
-  function clampHorizontal(a: number) {
-    const normalized = ((a % 360) + 360) % 360;
-    const signed = normalized > 180 ? normalized - 360 : normalized;
-    return Math.max(-90, Math.min(90, Math.round(signed)));
-  }
 </script>
 
 <div
@@ -369,13 +363,17 @@
           <div
             class="bg-slate-900/40 border border-slate-800 rounded-3xl p-4 shadow-2xl backdrop-blur-sm"
           >
-            <div class="relative group rounded-2xl overflow-hidden shadow-inner border border-slate-800">
+            <div
+              class="relative group rounded-2xl overflow-hidden shadow-inner border border-slate-800"
+            >
               <img
                 src={angleImage}
                 alt="Generated View"
                 class="w-full h-auto block"
               />
-              <div class="absolute inset-0 bg-slate-950/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center backdrop-blur-[2px]">
+              <div
+                class="absolute inset-0 bg-slate-950/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center backdrop-blur-[2px]"
+              >
                 <a
                   href={angleImage}
                   download="qwen-angle.jpg"
@@ -461,13 +459,17 @@
         <div
           class="max-w-2xl mx-auto bg-slate-900/40 border border-slate-800 rounded-3xl p-4 shadow-2xl backdrop-blur-sm"
         >
-          <div class="relative group rounded-2xl overflow-hidden shadow-inner border border-slate-800">
+          <div
+            class="relative group rounded-2xl overflow-hidden shadow-inner border border-slate-800"
+          >
             <img
               src={`data:image/jpeg;base64,${finalImage}`}
               alt="Final Generated Result"
               class="w-full h-auto block"
             />
-            <div class="absolute inset-0 bg-slate-950/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center backdrop-blur-[2px]">
+            <div
+              class="absolute inset-0 bg-slate-950/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center backdrop-blur-[2px]"
+            >
               <a
                 href={`data:image/jpeg;base64,${finalImage}`}
                 download="nanobanana-result.jpg"
